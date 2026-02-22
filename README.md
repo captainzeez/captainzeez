@@ -1,4 +1,4 @@
-# Hey, I'm Captain Zeez 👋
+# Hey, I'm CaptainZeez 👋
 
 **Blockchain Data Analyst | On-Chain Researcher**
 
